@@ -1,0 +1,723 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>New Tiger 5 – Unit 4 · Reading & Jobs Practice</title>
+  <style>
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: linear-gradient(135deg, #f3e5f5, #e8eaf6);
+      color: #222;
+      padding: 20px;
+      line-height: 1.5;
+      max-width: 980px;
+      margin: 0 auto;
+    }
+
+    h1, h2 {
+      color: #1a237e;
+      margin-top: 0;
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 6px;
+      letter-spacing: 0.03em;
+    }
+
+    .subtitle {
+      text-align: center;
+      margin-bottom: 25px;
+      color: #3949ab;
+      font-size: 0.98rem;
+    }
+
+    .badge {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.9);
+      color: #1a237e;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      margin: 0 4px;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.12);
+    }
+
+    .card {
+      background: #ffffff;
+      border-radius: 14px;
+      padding: 18px 20px 20px;
+      margin-bottom: 24px;
+      box-shadow: 0 4px 14px rgba(26, 35, 126, 0.12);
+      border-left: 6px solid #7e57c2;
+    }
+
+    #ex2.card {
+      border-left-color: #ff7043;
+    }
+
+    #ex3.card {
+      border-left-color: #26a69a;
+    }
+
+    .card h2 {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 1.15rem;
+    }
+
+    .card h2 span.icon {
+      font-size: 1.3rem;
+    }
+
+    .reading-text {
+      background: #e8eaf6;
+      border-radius: 10px;
+      padding: 12px 14px;
+      margin-bottom: 14px;
+      font-size: 0.98rem;
+      border: 1px solid rgba(63, 81, 181, 0.2);
+    }
+
+    .reading-text strong {
+      color: #1a237e;
+    }
+
+    .question {
+      margin: 9px 0;
+      padding: 8px 9px;
+      border-radius: 10px;
+      transition: background-color 0.2s ease, transform 0.15s ease;
+    }
+
+    .question.correct {
+      background: #e8f5e9;
+      border: 1px solid #66bb6a;
+      transform: translateY(-1px);
+    }
+
+    .question.incorrect {
+      background: #ffebee;
+      border: 1px solid #ef5350;
+    }
+
+    .options {
+      margin-top: 4px;
+    }
+
+    .options label {
+      margin-right: 14px;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+
+    .hint {
+      font-size: 0.82rem;
+      margin-top: 4px;
+    }
+
+    .hint.correct {
+      color: #1b5e20;
+    }
+
+    .hint.wrong {
+      color: #b71c1c;
+    }
+
+    .result {
+      font-weight: 600;
+      margin-top: 12px;
+      color: #283593;
+      font-size: 0.95rem;
+    }
+
+    .coach-note {
+      font-size: 0.85rem;
+      color: #5e35b1;
+      margin-top: 4px;
+      font-style: italic;
+    }
+
+    button {
+      margin-top: 10px;
+      margin-right: 10px;
+      padding: 8px 18px;
+      border-radius: 999px;
+      border: none;
+      background: linear-gradient(135deg, #3949ab, #5c6bc0);
+      color: #ffffff;
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 0.95rem;
+      box-shadow: 0 2px 6px rgba(63,81,181,0.4);
+      transition: transform 0.15s ease, box-shadow 0.15s ease, filter 0.15s ease;
+    }
+
+    button.secondary {
+      background: linear-gradient(135deg, #e0e0e0, #f5f5f5);
+      color: #333;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.2);
+    }
+
+    button:hover {
+      filter: brightness(1.05);
+      transform: translateY(-1px);
+      box-shadow: 0 4px 10px rgba(63,81,181,0.45);
+    }
+
+    button.secondary:hover {
+      box-shadow: 0 3px 8px rgba(0,0,0,0.26);
+    }
+
+    small {
+      color: #555;
+    }
+
+    @media (max-width: 600px) {
+      .options label {
+        display: inline-block;
+        margin-bottom: 4px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <h1>New Tiger 5 – Unit 4</h1>
+  <p class="subtitle">
+    <span class="badge">Exam-style practice</span>
+    <span class="badge">Reading & jobs</span>
+    <span class="badge">Coach Robin mode: ON ⚡</span>
+  </p>
+
+  <!-- EXERCISE 1: T / F / DS -->
+  <section class="card" id="ex1">
+    <h2><span class="icon">🧠</span> Exercise 1 – T / F / DS Reading</h2>
+    <p><small>Read the text. Then for sentences 1–8, choose T (true), F (false) or DS (doesn’t say).</small></p>
+
+    <div class="reading-text">
+      <p><strong>Jobs Day at School</strong></p>
+      <p>
+        Last Friday our class had a Jobs Day at school. In the morning a firefighter visited us.
+        She told us about her job and showed us her heavy helmet and special jacket.
+        She explained that firefighters sometimes work at night and at weekends when there are emergencies.
+      </p>
+      <p>
+        After break, a vet came to the classroom. He brought a big poster with pictures of
+        dogs, cats and rabbits. He said he works in a small clinic near the park, not in a zoo,
+        and he often looks after sick pets from our neighbourhood.
+      </p>
+      <p>
+        In the afternoon we worked in groups and made posters about dangerous jobs.
+        One group wrote about pilots, divers and window cleaners on tall buildings.
+        At the end of the day our teacher asked us about our dream jobs.
+        Half of the class wanted to be vets. Only one student chose “window cleaner on a skyscraper”
+        as their dream job.
+      </p>
+    </div>
+
+    <p><strong>T = true · F = false · DS = doesn’t say</strong></p>
+
+    <div class="question" id="tfds-q1">
+      <p>1. Jobs Day was last Friday.</p>
+      <div class="options">
+        <label><input type="radio" name="q1" value="T"> T</label>
+        <label><input type="radio" name="q1" value="F"> F</label>
+        <label><input type="radio" name="q1" value="DS"> DS</label>
+      </div>
+      <div class="hint" id="tfds-hint-1"></div>
+    </div>
+
+    <div class="question" id="tfds-q2">
+      <p>2. The firefighter showed the class her helmet and jacket.</p>
+      <div class="options">
+        <label><input type="radio" name="q2" value="T"> T</label>
+        <label><input type="radio" name="q2" value="F"> F</label>
+        <label><input type="radio" name="q2" value="DS"> DS</label>
+      </div>
+      <div class="hint" id="tfds-hint-2"></div>
+    </div>
+
+    <div class="question" id="tfds-q3">
+      <p>3. The vet works in a zoo far from the school.</p>
+      <div class="options">
+        <label><input type="radio" name="q3" value="T"> T</label>
+        <label><input type="radio" name="q3" value="F"> F</label>
+        <label><input type="radio" name="q3" value="DS"> DS</label>
+      </div>
+      <div class="hint" id="tfds-hint-3"></div>
+    </div>
+
+    <div class="question" id="tfds-q4">
+      <p>4. Some parents came to Jobs Day and talked about their jobs.</p>
+      <div class="options">
+        <label><input type="radio" name="q4" value="T"> T</label>
+        <label><input type="radio" name="q4" value="F"> F</label>
+        <label><input type="radio" name="q4" value="DS"> DS</label>
+      </div>
+      <div class="hint" id="tfds-hint-4"></div>
+    </div>
+
+    <div class="question" id="tfds-q5">
+      <p>5. The students made posters about dangerous jobs.</p>
+      <div class="options">
+        <label><input type="radio" name="q5" value="T"> T</label>
+        <label><input type="radio" name="q5" value="F"> F</label>
+        <label><input type="radio" name="q5" value="DS"> DS</label>
+      </div>
+      <div class="hint" id="tfds-hint-5"></div>
+    </div>
+
+    <div class="question" id="tfds-q6">
+      <p>6. One group wrote about pilots, divers and window cleaners.</p>
+      <div class="options">
+        <label><input type="radio" name="q6" value="T"> T</label>
+        <label><input type="radio" name="q6" value="F"> F</label>
+        <label><input type="radio" name="q6" value="DS"> DS</label>
+      </div>
+      <div class="hint" id="tfds-hint-6"></div>
+    </div>
+
+    <div class="question" id="tfds-q7">
+      <p>7. All the students wanted to be vets in the future.</p>
+      <div class="options">
+        <label><input type="radio" name="q7" value="T"> T</label>
+        <label><input type="radio" name="q7" value="F"> F</label>
+        <label><input type="radio" name="q7" value="DS"> DS</label>
+      </div>
+      <div class="hint" id="tfds-hint-7"></div>
+    </div>
+
+    <div class="question" id="tfds-q8">
+      <p>8. The text says that the student who chose “window cleaner on a skyscraper” is a boy.</p>
+      <div class="options">
+        <label><input type="radio" name="q8" value="T"> T</label>
+        <label><input type="radio" name="q8" value="F"> F</label>
+        <label><input type="radio" name="q8" value="DS"> DS</label>
+      </div>
+      <div class="hint" id="tfds-hint-8"></div>
+    </div>
+
+    <button onclick="checkTFDS()">Check answers – Exercise 1</button>
+    <button class="secondary" onclick="resetTFDS()">Reset</button>
+    <div class="result" id="tfds-result"></div>
+    <div class="coach-note" id="tfds-coach"></div>
+  </section>
+
+  <!-- EXERCISE 2: CHOOSE THE PERSON -->
+  <section class="card" id="ex2">
+    <h2><span class="icon">🚁</span> Exercise 2 – Who is it? (Choose the person)</h2>
+    <p><small>Read about Ashley and Ben. Then choose the correct person for sentences 1–6.</small></p>
+
+    <div class="reading-text">
+      <p><strong>Ashley – Mountain Rescue Pilot</strong></p>
+      <p>
+        I’m Ashley and I fly a small helicopter for the mountain rescue service.
+        My team helps climbers and hikers when they have accidents in the mountains.
+        We practise every week and we must be very fit.
+        In winter it’s often snowing and the wind is strong, so the job can be dangerous.
+        I usually start work very early in the morning, but sometimes we also fly at night when there is an emergency.
+      </p>
+      <p><strong>Ben – City Firefighter</strong></p>
+      <p>
+        My name’s Ben and I’m a firefighter in a big city.
+        Our station is near the city centre, close to many tall offices and apartment blocks.
+        We drive big red fire engines and carry heavy equipment.
+        We often have to walk or run up many stairs to help people.
+        The training for my job was long and difficult, but now I love working with my team.
+        We are always ready when the alarm rings.
+      </p>
+    </div>
+
+    <div class="question" id="people-q1">
+      <p>1. _____ works mainly in the mountains.</p>
+      <div class="options">
+        <label><input type="radio" name="p1" value="Ashley"> Ashley</label>
+        <label><input type="radio" name="p1" value="Ben"> Ben</label>
+      </div>
+      <div class="hint" id="people-hint-1"></div>
+    </div>
+
+    <div class="question" id="people-q2">
+      <p>2. _____ works near many tall buildings.</p>
+      <div class="options">
+        <label><input type="radio" name="p2" value="Ashley"> Ashley</label>
+        <label><input type="radio" name="p2" value="Ben"> Ben</label>
+      </div>
+      <div class="hint" id="people-hint-2"></div>
+    </div>
+
+    <div class="question" id="people-q3">
+      <p>3. _____ sometimes flies at night.</p>
+      <div class="options">
+        <label><input type="radio" name="p3" value="Ashley"> Ashley</label>
+        <label><input type="radio" name="p3" value="Ben"> Ben</label>
+      </div>
+      <div class="hint" id="people-hint-3"></div>
+    </div>
+
+    <div class="question" id="people-q4">
+      <p>4. _____ uses fire engines in his job.</p>
+      <div class="options">
+        <label><input type="radio" name="p4" value="Ashley"> Ashley</label>
+        <label><input type="radio" name="p4" value="Ben"> Ben</label>
+      </div>
+      <div class="hint" id="people-hint-4"></div>
+    </div>
+
+    <div class="question" id="people-q5">
+      <p>5. _____ says the job can be dangerous in bad weather.</p>
+      <div class="options">
+        <label><input type="radio" name="p5" value="Ashley"> Ashley</label>
+        <label><input type="radio" name="p5" value="Ben"> Ben</label>
+      </div>
+      <div class="hint" id="people-hint-5"></div>
+    </div>
+
+    <div class="question" id="people-q6">
+      <p>6. _____ had long and difficult training for the job.</p>
+      <div class="options">
+        <label><input type="radio" name="p6" value="Ashley"> Ashley</label>
+        <label><input type="radio" name="p6" value="Ben"> Ben</label>
+      </div>
+      <div class="hint" id="people-hint-6"></div>
+    </div>
+
+    <button onclick="checkPeople()">Check answers – Exercise 2</button>
+    <button class="secondary" onclick="resetPeople()">Reset</button>
+    <div class="result" id="people-result"></div>
+    <div class="coach-note" id="people-coach"></div>
+  </section>
+
+  <!-- EXERCISE 3: CHOOSE THE BEST JOB -->
+  <section class="card" id="ex3">
+    <h2><span class="icon">🔥</span> Exercise 3 – The perfect job</h2>
+    <p><small>Read about each person and choose the best job.</small></p>
+
+    <div class="question" id="jobs-q1">
+      <p><strong>1. Olivia</strong></p>
+      <p>
+        I love cooking for my family and trying new recipes.
+        I enjoy working in a hot kitchen and I don’t want to work in a hospital.
+      </p>
+      <div class="options">
+        <label for="job1">Choose a job:</label>
+        <select id="job1">
+          <option value="">-- choose --</option>
+          <option value="chef">chef</option>
+          <option value="doctor">doctor</option>
+          <option value="vet">vet</option>
+        </select>
+      </div>
+      <div class="hint" id="jobs-hint-1"></div>
+    </div>
+
+    <div class="question" id="jobs-q2">
+      <p><strong>2. Max</strong></p>
+      <p>
+        I love animals and I don’t mind getting dirty.
+        I want to help sick horses and dogs and I prefer the countryside to a city office.
+      </p>
+      <div class="options">
+        <label for="job2">Choose a job:</label>
+        <select id="job2">
+          <option value="">-- choose --</option>
+          <option value="vet">vet</option>
+          <option value="lawyer">lawyer</option>
+          <option value="shop assistant">shop assistant</option>
+        </select>
+      </div>
+      <div class="hint" id="jobs-hint-2"></div>
+    </div>
+
+    <div class="question" id="jobs-q3">
+      <p><strong>3. Sanjay</strong></p>
+      <p>
+        I read the news every day and I write the school blog.
+        I love talking to new people and I’m not shy on camera.
+      </p>
+      <div class="options">
+        <label for="job3">Choose a job:</label>
+        <select id="job3">
+          <option value="">-- choose --</option>
+          <option value="journalist">journalist</option>
+          <option value="mechanic">mechanic</option>
+          <option value="pilot">pilot</option>
+        </select>
+      </div>
+      <div class="hint" id="jobs-hint-3"></div>
+    </div>
+
+    <div class="question" id="jobs-q4">
+      <p><strong>4. Emma</strong></p>
+      <p>
+        I’m very good at maths and science and I love building things with Lego.
+        In the future I want to design bridges or machines.
+      </p>
+      <div class="options">
+        <label for="job4">Choose a job:</label>
+        <select id="job4">
+          <option value="">-- choose --</option>
+          <option value="engineer">engineer</option>
+          <option value="actor">actor</option>
+          <option value="nurse">nurse</option>
+        </select>
+      </div>
+      <div class="hint" id="jobs-hint-4"></div>
+    </div>
+
+    <div class="question" id="jobs-q5">
+      <p><strong>5. Lucas</strong></p>
+      <p>
+        I love clothes and drawing. I design outfits and patterns in my sketchbook.
+        I’m not very interested in cars or machines.
+      </p>
+      <div class="options">
+        <label for="job5">Choose a job:</label>
+        <select id="job5">
+          <option value="">-- choose --</option>
+          <option value="fashion designer">fashion designer</option>
+          <option value="driver">driver</option>
+          <option value="scientist">scientist</option>
+        </select>
+      </div>
+      <div class="hint" id="jobs-hint-5"></div>
+    </div>
+
+    <button onclick="checkJobs()">Check answers – Exercise 3</button>
+    <button class="secondary" onclick="resetJobs()">Reset</button>
+    <div class="result" id="jobs-result"></div>
+    <div class="coach-note" id="jobs-coach"></div>
+  </section>
+
+  <script>
+    // Helper: random small praise for coach notes
+    function randomPraise() {
+      const lines = [
+        "Nice progress, exam hero in training 💪",
+        "Good work – your English brain is waking up ⚡",
+        "Solid effort. Keep your focus and go again 🎯",
+        "You’re building strong reading muscles 🧠",
+        "Coach Robin approves this hustle 🚀"
+      ];
+      return lines[Math.floor(Math.random() * lines.length)];
+    }
+
+    // EXERCISE 1 – T/F/DS
+    function checkTFDS() {
+      const answers = ["T", "T", "F", "DS", "T", "T", "F", "DS"];
+      const hints = [
+        "Check the first line: when was Jobs Day?",
+        "What did the firefighter show the class?",
+        "Where does the vet work?",
+        "Is there any information about parents visiting the class?",
+        "What kind of posters did the class make?",
+        "Read the sentence about one group and their poster.",
+        "Read carefully: how many students wanted to be vets?",
+        "Does the text say if that student is a boy or a girl?"
+      ];
+
+      let score = 0;
+      const total = answers.length;
+
+      for (let i = 0; i < total; i++) {
+        const qNumber = i + 1;
+        const selected = document.querySelector('input[name="q' + qNumber + '"]:checked');
+        const questionDiv = document.getElementById("tfds-q" + qNumber);
+        const hintSpan = document.getElementById("tfds-hint-" + qNumber);
+
+        questionDiv.classList.remove("correct", "incorrect");
+        hintSpan.textContent = "";
+        hintSpan.classList.remove("correct", "wrong");
+
+        if (!selected) {
+          hintSpan.textContent = "Choose one option: T, F or DS.";
+          hintSpan.classList.add("wrong");
+          continue;
+        }
+
+        if (selected.value === answers[i]) {
+          score++;
+          questionDiv.classList.add("correct");
+          hintSpan.textContent = "Nice! That’s correct 💪";
+          hintSpan.classList.add("correct");
+        } else {
+          questionDiv.classList.add("incorrect");
+          hintSpan.textContent = "Almost! Hint: " + hints[i];
+          hintSpan.classList.add("wrong");
+        }
+      }
+
+      const result = document.getElementById("tfds-result");
+      const coach = document.getElementById("tfds-coach");
+      let message;
+      if (score === total) {
+        message = "Score: " + score + " / " + total + ". You’re on fire! Full marks, job legend 🔥";
+      } else if (score >= 5) {
+        message = "Score: " + score + " / " + total + ". Strong work! Fix the red ones and go for perfect.";
+      } else {
+        message = "Score: " + score + " / " + total + ". Good effort. Read again, use the hints and try once more.";
+      }
+      result.textContent = message;
+      coach.textContent = "Coach Robin says: " + randomPraise();
+    }
+
+    function resetTFDS() {
+      document.querySelectorAll('#ex1 input[type="radio"]').forEach(function (input) {
+        input.checked = false;
+      });
+      for (let i = 1; i <= 8; i++) {
+        document.getElementById("tfds-q" + i).classList.remove("correct", "incorrect");
+        const hintSpan = document.getElementById("tfds-hint-" + i);
+        hintSpan.textContent = "";
+        hintSpan.classList.remove("correct", "wrong");
+      }
+      document.getElementById("tfds-result").textContent = "";
+      document.getElementById("tfds-coach").textContent = "";
+    }
+
+    // EXERCISE 2 – PEOPLE (Ashley / Ben)
+    function checkPeople() {
+      const answers = ["Ashley", "Ben", "Ashley", "Ben", "Ashley", "Ben"];
+      const hints = [
+        "Who works in the mountains?",
+        "Who works near tall offices and apartment blocks?",
+        "Who sometimes flies at night?",
+        "Who drives fire engines?",
+        "Who talks about dangerous weather conditions?",
+        "Who says the training for the job was long and difficult?"
+      ];
+
+      let score = 0;
+      const total = answers.length;
+
+      for (let i = 0; i < total; i++) {
+        const qNumber = i + 1;
+        const selected = document.querySelector('input[name="p' + qNumber + '"]:checked');
+        const questionDiv = document.getElementById("people-q" + qNumber);
+        const hintSpan = document.getElementById("people-hint-" + qNumber);
+
+        questionDiv.classList.remove("correct", "incorrect");
+        hintSpan.textContent = "";
+        hintSpan.classList.remove("correct", "wrong");
+
+        if (!selected) {
+          hintSpan.textContent = "Choose Ashley or Ben.";
+          hintSpan.classList.add("wrong");
+          continue;
+        }
+
+        if (selected.value === answers[i]) {
+          score++;
+          questionDiv.classList.add("correct");
+          hintSpan.textContent = "Yes! Great choice ✅";
+          hintSpan.classList.add("correct");
+        } else {
+          questionDiv.classList.add("incorrect");
+          hintSpan.textContent = "Almost! Hint: " + hints[i];
+          hintSpan.classList.add("wrong");
+        }
+      }
+
+      const result = document.getElementById("people-result");
+      const coach = document.getElementById("people-coach");
+      let message;
+      if (score === total) {
+        message = "Score: " + score + " / " + total + ". Perfect! You understood both jobs 100%. 🚀";
+      } else if (score >= 4) {
+        message = "Score: " + score + " / " + total + ". Good job. Check the red questions and try again.";
+      } else {
+        message = "Score: " + score + " / " + total + ". Keep going! Re-read the texts and use the hints.";
+      }
+      result.textContent = message;
+      coach.textContent = "Coach Robin says: " + randomPraise();
+    }
+
+    function resetPeople() {
+      document.querySelectorAll('#ex2 input[type="radio"]').forEach(function (input) {
+        input.checked = false;
+      });
+      for (let i = 1; i <= 6; i++) {
+        document.getElementById("people-q" + i).classList.remove("correct", "incorrect");
+        const hintSpan = document.getElementById("people-hint-" + i);
+        hintSpan.textContent = "";
+        hintSpan.classList.remove("correct", "wrong");
+      }
+      document.getElementById("people-result").textContent = "";
+      document.getElementById("people-coach").textContent = "";
+    }
+
+    // EXERCISE 3 – JOB CHOICE
+    function checkJobs() {
+      const answers = ["chef", "vet", "journalist", "engineer", "fashion designer"];
+      const hints = [
+        "Who works with food in a kitchen?",
+        "Who helps sick animals, often in the countryside?",
+        "Who writes news and talks to many people?",
+        "Who designs bridges or machines?",
+        "Who designs clothes and patterns?"
+      ];
+
+      let score = 0;
+      const total = answers.length;
+
+      for (let i = 0; i < total; i++) {
+        const qNumber = i + 1;
+        const select = document.getElementById("job" + qNumber);
+        const questionDiv = document.getElementById("jobs-q" + qNumber);
+        const hintSpan = document.getElementById("jobs-hint-" + qNumber);
+
+        questionDiv.classList.remove("correct", "incorrect");
+        hintSpan.textContent = "";
+        hintSpan.classList.remove("correct", "wrong");
+
+        if (!select.value) {
+          hintSpan.textContent = "Choose a job from the list.";
+          hintSpan.classList.add("wrong");
+          continue;
+        }
+
+        if (select.value === answers[i]) {
+          score++;
+          questionDiv.classList.add("correct");
+          hintSpan.textContent = "Nice match! ✅";
+          hintSpan.classList.add("correct");
+        } else {
+          questionDiv.classList.add("incorrect");
+          hintSpan.textContent = "Almost! Hint: " + hints[i];
+          hintSpan.classList.add("wrong");
+        }
+      }
+
+      const result = document.getElementById("jobs-result");
+      const coach = document.getElementById("jobs-coach");
+      let message;
+      if (score === total) {
+        message = "Score: " + score + " / " + total + ". Excellent! Your job-matching skills are on fire. 🔥";
+      } else if (score >= 3) {
+        message = "Score: " + score + " / " + total + ". Nice work. Look again at the red ones and upgrade your score.";
+      } else {
+        message = "Score: " + score + " / " + total + ". Not bad! Re-read the descriptions and use the hints to improve.";
+      }
+      result.textContent = message;
+      coach.textContent = "Coach Robin says: " + randomPraise();
+    }
+
+    function resetJobs() {
+      for (let i = 1; i <= 5; i++) {
+        const select = document.getElementById("job" + i);
+        select.selectedIndex = 0;
+        document.getElementById("jobs-q" + i).classList.remove("correct", "incorrect");
+        const hintSpan = document.getElementById("jobs-hint-" + i);
+        hintSpan.textContent = "";
+        hintSpan.classList.remove("correct", "wrong");
+      }
+      document.getElementById("jobs-result").textContent = "";
+      document.getElementById("jobs-coach").textContent = "";
+    }
+  </script>
+</body>
+</html>
